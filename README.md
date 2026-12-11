@@ -2,9 +2,9 @@
 
 `Invoke-MachineKeyRotation.ps1` inventories and rotates ASP.NET machine keys for classic ASP.NET (.NET Framework) applications on IIS.
 
-Attackers exploiting [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) (NemesIIS) and [CVE-2026-145705](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705) (IIS2Bleed) are stealing ASP.NET machine keys. Stolen keys keep working after the December 2026 updates, so rotate them: now, and again after patching.
+Attackers exploiting [CVE-2026-142748](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748) (NemesIIS) and [CVE-2026-145705](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705) (HTTP.sys, nicknamed IIS2Bleed) are stealing ASP.NET machine keys. Stolen keys keep working after the December 2026 updates, so rotate them: now, and again after patching.
 
-Blog post: [POST URL]
+Blog post: [CVE-2026-142748 (NemesIIS): rotate your ASP.NET machine keys, don't wait for the patch window](https://cloud-secure.ai/2026/12/11/cve-2026-142748-nemesiis-rotate-aspnet-machine-keys/)
 
 ## What it does
 
